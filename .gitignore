@@ -1,0 +1,4 @@
+# Claves de git-crypt: NUNCA al repo
+*.key
+*.gpg
+git-crypt-key*

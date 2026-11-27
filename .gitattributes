@@ -1,0 +1,9 @@
+# Cifrado con git-crypt: el contenido viaja cifrado, los nombres se ven.
+# Ajusta los patrones a tu gusto; todo lo que case aquí se cifra en el repo.
+boveda/**   filter=git-crypt diff=git-crypt
+privado/**  filter=git-crypt diff=git-crypt
+
+# Nunca cifrar lo que git necesita leer en claro
+.gitattributes  !filter !diff
+.gitignore      !filter !diff
+README.md       !filter !diff
